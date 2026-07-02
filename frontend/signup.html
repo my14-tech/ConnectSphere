@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account | ConnectSphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-shell">
+    <section class="auth-visual">
+      <div class="auth-visual__content">
+        <div class="brand-pill">ConnectSphere • start your presence</div>
+        <h1>Join a community that feels modern, social, and intentional.</h1>
+        <p>Create your profile, follow inspiring voices, and share your world with a polished experience.</p>
+        <ul class="feature-list">
+          <li>Curated social discovery</li>
+          <li>Thoughtful profile building</li>
+          <li>Elegant, fast interactions</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="form-card">
+        <div class="auth-header">
+          <p class="eyebrow">New account</p>
+          <h2>Create your account</h2>
+          <p class="auth-copy">Join ConnectSphere and start sharing your story with confidence.</p>
+        </div>
+
+        <label class="field">
+          <span>Username</span>
+          <input id="username" placeholder="Choose a username" />
+        </label>
+
+        <label class="field">
+          <span>Email address</span>
+          <input id="email" type="email" placeholder="you@example.com" />
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="password" type="password" placeholder="Create a secure password" />
+        </label>
+
+        <div class="button-row">
+          <button class="btn" onclick="signup()">Create Account</button>
+        </div>
+
+        <p class="helper-text">Already have an account? <a href="login.html">Log in</a></p>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

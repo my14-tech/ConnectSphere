@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | ConnectSphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div>
+          <h1>ConnectSphere</h1>
+          <p class="brand-subtitle">See what your network is sharing</p>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Menu</h3>
+        <a class="nav-link active" href="home.html">🏠 Home</a>
+        <a class="nav-link" href="profile.html">👤 Profile</a>
+        <a class="nav-link" href="login.html">↩ Log Out</a>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Community</h3>
+        <p class="sidebar-tip">Discover updates, stay connected, and follow conversations that matter.</p>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <section class="card story-card">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow eyebrow--dark">Your feed</p>
+            <h2>Good to see you again</h2>
+          </div>
+          <div class="badge-row">
+            <span class="stat-pill">● Online</span>
+            <span class="stat-pill">Updates</span>
+          </div>
+        </div>
+        <p class="page-subtitle">Share updates, browse what others are posting, and stay close to your circle.</p>
+      </section>
+
+      <div class="main-grid">
+        <div class="feed-column">
+          <section class="composer card">
+            <div class="composer-header">
+              <div>
+                <h2>Create post</h2>
+                <p class="composer-subtitle">Tell your network what’s on your mind.</p>
+              </div>
+            </div>
+            <textarea id="postContent" placeholder="Write something..."></textarea>
+            <div class="composer-actions">
+              <button onclick="createPost()">Post</button>
+              <button class="secondary" onclick="loadFeed()">Refresh</button>
+              <button class="secondary" onclick="loadBookmarks()">Saved</button>
+            </div>
+          </section>
+
+          <section class="card feed-card">
+            <div class="section-header">
+              <div>
+                <h2>Feed</h2>
+                <p class="composer-subtitle">Updates from the people and posts you follow.</p>
+              </div>
+            </div>
+            <div id="feed"></div>
+          </section>
+        </div>
+
+        <aside class="right-rail">
+          <section class="card discover-card">
+            <div class="section-header">
+              <div>
+                <h2>Discover people</h2>
+                <p class="composer-subtitle">Search for profiles and find people to follow.</p>
+              </div>
+            </div>
+            <div class="search-row">
+              <input id="searchInput" placeholder="Search username" />
+              <button onclick="searchUsers()">Search</button>
+            </div>
+            <div id="searchResults"></div>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    window.onload = function () {
+      if (!localStorage.getItem("token")) {
+        window.location.href = "login.html";
+      } else {
+        loadFeed();
+      }
+    };
+  </script>
+</body>
+</html>

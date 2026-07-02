@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In | ConnectSphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-shell">
+    <section class="auth-visual">
+      <div class="auth-visual__content">
+        <div class="brand-pill">ConnectSphere • social, refined</div>
+        <h1>Stay connected with a platform that feels effortless.</h1>
+        <p>Discover creators, share moments, and build a meaningful presence online with a cleaner experience.</p>
+        <ul class="feature-list">
+          <li>Streamlined sharing</li>
+          <li>Personalized discovery</li>
+          <li>Beautiful, distraction-free design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="form-card">
+        <div class="auth-header">
+          <p class="eyebrow">Welcome back</p>
+          <h2>Sign in to your account</h2>
+          <p class="auth-copy">Access your feed, updates, and community in one polished space.</p>
+        </div>
+
+        <label class="field">
+          <span>Email address</span>
+          <input id="loginEmail" type="email" placeholder="you@example.com" />
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="loginPassword" type="password" placeholder="Enter your password" />
+        </label>
+
+        <div class="button-row">
+          <button class="btn" onclick="login()">Sign In</button>
+        </div>
+
+        <p class="helper-text">New here? <a href="signup.html">Create an account</a></p>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

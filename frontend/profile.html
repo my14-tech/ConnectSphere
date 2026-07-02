@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | ConnectSphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <h1>ConnectSphere</h1>
+      <p class="brand-subtitle">Manage your identity</p>
+      <div class="sidebar-section">
+        <h3>Navigation</h3>
+        <a class="nav-link" href="home.html">Home</a>
+        <a class="nav-link" href="profile.html">Profile</a>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <section class="card hero-card">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow eyebrow--dark">Your identity</p>
+            <h2>Your Profile</h2>
+          </div>
+          <div class="badge-row">
+            <span class="stat-pill">● Updated</span>
+            <span class="stat-pill">Personal brand</span>
+          </div>
+        </div>
+        <p class="page-subtitle">Make your profile feel as polished as the rest of your experience.</p>
+      </section>
+
+      <section class="card">
+        <h2>Profile details</h2>
+        <input id="fullName" placeholder="Full Name" />
+        <textarea id="bio" placeholder="Tell people about yourself"></textarea>
+        <button onclick="updateProfile()">Save Profile</button>
+        <input id="profilePicture" type="file" />
+        <button onclick="uploadProfilePicture()">Upload Photo</button>
+        <div id="profileInfo" class="profile-card"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    window.onload = function () {
+      if (!localStorage.getItem("token")) {
+        window.location.href = "login.html";
+      } else {
+        loadProfile();
+      }
+    };
+  </script>
+</body>
+</html>
